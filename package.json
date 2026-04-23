@@ -1,0 +1,37 @@
+{
+  "name": "ts-feature-flag",
+  "version": "1.0.0",
+  "description": "Lightweight TypeScript feature flag engine with typed flag keys, env resolution, user targeting, percentage rollouts, and A/B variant assignment. Zero dependencies.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "feature-flag",
+    "feature-toggle",
+    "ab-testing",
+    "rollout",
+    "typescript",
+    "zero-dependency"
+  ],
+  "author": "AVANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-feature-flag.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "@types/jest": "^29.5.0"
+  }
+}
